@@ -1,0 +1,44 @@
+<template>
+    <lightning-card title="Available Events">
+        <template if:true={events}>
+            <template for:each={events} for:item="ev">
+                <div key={ev.Id} class="slds-box slds-m-around_small">
+                    <p><b>{ev.Event_Name__c}</b></p>
+                    <p>Available Seats: {ev.Available_Seats__c}</p>
+                    <lightning-button 
+                        label="Register"
+                        data-id={ev.Id}
+                        onclick={handleSelect}>
+                    </lightning-button>
+                </div>
+            </template>
+        </template>
+    </lightning-card>
+
+    <template if:true={selectedEventId}>
+        <lightning-card title="Register for Event">
+            <div class="slds-p-around_medium">
+
+                <lightning-input 
+                    label="Participant Name"
+                    onchange={handleNameChange}>
+                </lightning-input>
+
+                <lightning-input 
+                    type="email"
+                    label="Email"
+                    onchange={handleEmailChange}>
+                </lightning-input>
+
+                <br/>
+
+                <lightning-button 
+                    label="Submit"
+                    variant="brand"
+                    onclick={register}>
+                </lightning-button>
+
+            </div>
+        </lightning-card>
+    </template>
+</template>

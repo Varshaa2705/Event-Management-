@@ -1,0 +1,41 @@
+<template>
+    <lightning-card title="Create Event">
+        <div class="slds-p-around_medium">
+
+            <lightning-input 
+                label="Event Name"
+                value={eventName}
+                onchange={handleNameChange}>
+            </lightning-input>
+
+            <lightning-input 
+                type="date"
+                label="Event Date"
+                value={eventDate}
+                onchange={handleDateChange}>
+            </lightning-input>
+
+            <lightning-input 
+                label="Location"
+                value={location}
+                onchange={handleLocationChange}>
+            </lightning-input>
+
+            <lightning-input 
+                type="number"
+                label="Maximum Capacity"
+                value={maxCapacity}
+                onchange={handleCapacityChange}>
+            </lightning-input>
+
+            <br/>
+
+            <lightning-button 
+                label="Create Event"
+                variant="brand"
+                onclick={createEvent}>
+            </lightning-button>
+
+        </div>
+    </lightning-card>
+</template>
