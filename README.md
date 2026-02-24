@@ -1,15 +1,62 @@
-# Salesforce DX Project: Next Steps
+#  Salesforce Development Projects
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+This repository contains Salesforce backend and frontend development components including Apex Classes, Apex Triggers, and Lightning Web Components (LWC).
+These projects demonstrate strong understanding of Salesforce architecture, automation logic, and UI development.
 
-## How Do You Plan to Deploy Your Changes?
+##  Technologies Used
+- Apex Classes
+- Apex Triggers
+- Batch Apex
+- Test Classes
+- Lightning Web Components (LWC)
+- SOQL & DML
+- Salesforce Lightning Experience
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+---
 
-## Configure Your Salesforce DX Project
+##  Project Components
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+###  Apex Classes
+- Business logic implementation
+- CRUD operations using SOQL & DML
+- Batch processing
+- Reusable utility classes
 
+### Apex Triggers
+- Before Insert / Update / Delete logic
+- After Insert / Update logic
+- Bulk-safe coding practices
+- Trigger handler pattern implementation
+
+### 🔹 Lightning Web Components (LWC)
+- Record creation forms
+- Dynamic data display
+- Apex integration using @wire and imperative calls
+- Lightning App Builder deployment
+
+##  Key Implementations
+
+✔ Account & Contact Automation  
+✔ Case Record Creation using LWC  
+✔ Batch Apex for Active Account Processing  
+✔ Trigger-based Contact Count Update  
+✔ Test Classes with High Code Coverage  
+
+ ## Testing
+- Test Classes written for all Apex logic
+- Bulk data handling tested
+- Code coverage maintained above 75%
+- 
+## What This Demonstrates
+- Strong understanding of Salesforce backend logic
+- Clean and optimized Apex coding
+- Real-time automation using Triggers
+- UI development using LWC
+- Debugging & governor limit handling
+- 
+## Author
+Varsha S P  
+Salesforce Developer  
 ## Read All About It
 
 - [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
